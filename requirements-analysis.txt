@@ -1,0 +1,11 @@
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+rasterio==1.5.2
+pillow==13.0.0
+pyshp==3.1.14
+scikit-learn==1.8.0
+matplotlib==3.10.8
+xlsxwriter==3.2.9
+ipython==9.19.1
+jupyterlab>=4,<5
