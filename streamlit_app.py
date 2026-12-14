@@ -1,4 +1,4 @@
-"""Aplikasi Streamlit untuk membaca Atlas Kendari tanpa koneksi ke Google Drive."""
+
 from pathlib import Path
 import streamlit as st
 
